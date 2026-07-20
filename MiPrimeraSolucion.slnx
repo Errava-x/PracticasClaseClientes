@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Calculadora/Calculadora.csproj" Id="6ea9e081-0625-4826-8882-c09c3e0945f8" />
+  <Project Path="MiPrimeraSolucion.Abstracciones/MiPrimeraSolucion.Abstracciones.csproj" Id="5eed3d12-501f-4907-9057-ef63b1788915" />
+  <Project Path="MiPrimeraSolucion.AccesoADatos/MiPrimeraSolucion.AccesoADatos.csproj" Id="a76d0ac9-ef52-4969-a7f4-aa8b41364a00" />
+  <Project Path="MiPrimeraSolucion.LogicaDeNegocio/MiPrimeraSolucion.LogicaDeNegocio.csproj" Id="c940ab24-3942-4003-9ca1-fa55cca79b17" />
+  <Project Path="MiPrimeraSolucion.UI/MiPrimeraSolucion.UI.csproj" Id="40587396-e1be-42b4-813f-402c0528b5b4" />
+</Solution>
