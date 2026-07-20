@@ -1,6 +1,9 @@
 .vs/
+packages/
 *.user
 *.suo
 bin/
 obj/
+*.user
+*.suo
 *.log

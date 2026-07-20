@@ -42,6 +42,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Clientes\AgregarCliente\AgregarClienteLN.cs" />
+    <Compile Include="Clientes\EliminarCliente\EliminarClienteLN.cs" />
+    <Compile Include="Clientes\ModificarCliente\ModificarClienteLN.cs" />
+    <Compile Include="Clientes\ObtenerClientePorId\ObtenerClientePorIdLN.cs" />
+    <Compile Include="Clientes\ObtenerLosClientes\ObtenerLosClientesLN.cs" />
     <Compile Include="General\Fechas\Fechas.cs" />
     <Compile Include="Inventario\AgregarElRepuesto\AgregarElRepuestoLN.cs" />
     <Compile Include="Inventario\EditarElRepuesto\EditarElRepuestoLN.cs" />

@@ -17,20 +17,21 @@
                     aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-			<div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
-				<ul class="navbar-nav flex-grow-1">
-					<li>@Html.ActionLink("Inicio", "Index", "Home", new { area = "" }, new { @class = "nav-link" })</li>
-					<li>@Html.ActionLink("Acerca de", "About", "Home", new { area = "" }, new { @class = "nav-link" })</li>
-					<li>@Html.ActionLink("Contacto", "Contact", "Home", new { area = "" }, new { @class = "nav-link" })</li>
+            <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
+                <ul class="navbar-nav flex-grow-1">
+                    <li>@Html.ActionLink("Inicio", "Index", "Home", new { area = "" }, new { @class = "nav-link" })</li>
+                    <li>@Html.ActionLink("Acerca de", "About", "Home", new { area = "" }, new { @class = "nav-link" })</li>
+                    <li>@Html.ActionLink("Contacto", "Contact", "Home", new { area = "" }, new { @class = "nav-link" })</li>
 					@if (User.Identity.IsAuthenticated)
                     {
                         if (User.IsInRole("Administrador")) { 
-						    <li>@Html.ActionLink("El inventario", "Index", "Inventario", new { area = "" }, new { @class = "nav-link" })</li>
+                    <li>@Html.ActionLink("El inventario", "Index", "Inventario", new { area = "" }, new { @class = "nav-link" })</li>
                         }
                     }
+                    <li>@Html.ActionLink("Los clientes", "Index", "Clientes", new { area = "" }, new { @class = "nav-link" })</li>
                 </ul>
 				@Html.Partial("_LoginPartial")
-			</div>
+            </div>
         </div>
     </nav>
     <div class="container body-content">

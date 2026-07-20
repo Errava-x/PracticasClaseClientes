@@ -13,5 +13,6 @@ namespace MiPrimeraSolucion.AccesoADatos.Entidades
 		public Contexto() { }
 
 		public DbSet<InventarioEntidad> Inventarios { get; set; }
-	}
+        public DbSet<ClienteEntidad> Clientes { get; set; }
+    }
 }

@@ -1,6 +1,12 @@
 ﻿let table = new DataTable('#myTable');
 
 $(document).ready(function () {
+	$('#mostrarAlerta').click(function () {
+		alert('Hola mundo');
+	});
+});
+
+$(document).ready(function () {
 
 	$('#mostrarAlerta').click(function () {
 		//alert('Hola mundo');
@@ -29,6 +35,6 @@ $(document).ready(function () {
 				});
 			}
 		});
-	});
+});
 
 });

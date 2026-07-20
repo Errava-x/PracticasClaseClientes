@@ -80,13 +80,20 @@ namespace MiPrimeraSolucion.UI.Controllers
         [HttpPost]
         public ActionResult AgregarRepuesto(InventarioDto elInventarioParaGuardar)
         {
-			// TODO: Add insert logic here
+            try
+            {
+                // TODO: Add insert logic here
 			    ModeloValidacionAgregarInventarioDto modeloDeValidacion = _agregarElRepuesto.Agregar(elInventarioParaGuardar);
                 if (modeloDeValidacion.esValido && modeloDeValidacion.cantidadDeDatosAgregados > 0){
 					return RedirectToAction("Index");
 				}
             ViewBag.MensajeDeValidacion = modeloDeValidacion.mensajeDeValidacion;
-			return View(elInventarioParaGuardar);
+				return View(elInventarioParaGuardar);
+			}
+            catch
+            {
+                return View(elInventarioParaGuardar);
+            }
         }
 
         // GET: Inventario/Edit/5

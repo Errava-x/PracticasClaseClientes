@@ -51,6 +51,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Clientes\AgregarCliente\AgregarClienteAD.cs" />
+    <Compile Include="Clientes\EliminarCliente\EliminarClienteAD.cs" />
+    <Compile Include="Clientes\ModificarCliente\ModificarClienteAD.cs" />
+    <Compile Include="Clientes\ObtenerClientePorId\ObtenerClientePorIdAD.cs" />
+    <Compile Include="Clientes\ObtenerLosClientes\ObtenerLosClientesAD.cs" />
+    <Compile Include="Entidades\ClienteEntidad.cs" />
     <Compile Include="Entidades\Contexto.cs" />
     <Compile Include="Entidades\InventarioEntidad.cs" />
     <Compile Include="Inventario\AgregarElRepuesto\AgregarElRepuestoAD.cs" />
