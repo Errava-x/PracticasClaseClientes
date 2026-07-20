@@ -1,0 +1,118 @@
+﻿@model IEnumerable<MiPrimeraSolucion.Abstracciones.ModelosParaUI.Inventario.InventarioDto>
+
+@{
+	ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+<p>
+	@Html.ActionLink("Create New", "AgregarRepuesto")
+	| <button id="mostrarAlerta" class="btn btn-success">Mostrar alerta</button>
+	| <button id="mostrarVistaParcial" class="btn btn-warning">Mostrar vista parcial</button>
+</p>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+	<div class="modal-dialog modal-xl">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body">
+				...
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+				<button type="button" class="btn btn-primary">Save changes</button>
+			</div>
+		</div>
+	</div>
+</div>
+
+@*@Html.Partial("_ObtenerInventarioVistaParcial", Model)*@
+
+<table class="table" id="myTable">
+	<thead>
+		<tr>
+			<th>
+				@Html.DisplayNameFor(model => model.codigoDelRepuesto)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.nombreDelRepuesto)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.marcaDelRepuesto)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.vehiculo)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.modelo)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.anio)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.cantidad)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.fechaDeRegistro)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.fechaDeModificacion)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.estado)
+			</th>
+			<th></th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var item in Model)
+		{
+			<tr>
+				<td>
+					@Html.DisplayFor(modelItem => item.codigoDelRepuesto)
+				</td>
+				<td>
+					@Html.DisplayFor(modelItem => item.nombreDelRepuesto)
+				</td>
+				<td>
+					@Html.DisplayFor(modelItem => item.marcaDelRepuesto)
+				</td>
+				<td>
+					@Html.DisplayFor(modelItem => item.vehiculo)
+				</td>
+				<td>
+					@Html.DisplayFor(modelItem => item.modelo)
+				</td>
+				<td>
+					@Html.DisplayFor(modelItem => item.anio)
+				</td>
+				<td>
+					@Html.DisplayFor(modelItem => item.cantidad)
+				</td>
+				<td>
+					@Html.DisplayFor(modelItem => item.fechaDeRegistro)
+				</td>
+				<td>
+					@Html.DisplayFor(modelItem => item.fechaDeModificacion)
+				</td>
+				<td>
+					@Html.DisplayFor(modelItem => item.estado)
+				</td>
+				<td>
+					@Html.ActionLink("Editar", "Edit", new { id = item.id }) |
+					@Html.ActionLink("Detalles", "Details", new { id = item.id }) |
+					@Html.ActionLink("Eliminar", "Delete", new { id = item.id })
+				</td>
+			</tr>
+		}
+	</tbody>
+</table>
+
+@section scripts {
+	<script src="~/Scripts/ScriptsDeUI/Inventario/InventarioScript.js"></script>
+}
